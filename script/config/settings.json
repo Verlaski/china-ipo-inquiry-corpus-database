@@ -1,0 +1,9 @@
+{
+  "corpus_txt": "corpus-txt",
+  "pdf_prefix_map": {},
+  "v1_scope": {
+    "process_llm": ["main"],
+    "parse_only_pending_v2": ["accountant", "lawyer"],
+    "skip": ["update_version"]
+  }
+}
